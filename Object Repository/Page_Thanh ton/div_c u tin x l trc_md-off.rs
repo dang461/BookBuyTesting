@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_c u tin x l trc_md-off</name>
+   <tag></tag>
+   <elementGuidId>c5f08410-ff40-465f-a7fe-3c07672099bb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//md-radio-button[@id='radio_8'])[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#radio_9 > div.md-container.md-ink-ripple > div.md-off</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>19e463d3-5e1b-4aa4-8a05-fa0704be3770</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>md-off</value>
+      <webElementGuid>ad35b91f-3a3b-4686-adef-8777300e0d50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radio_9&quot;)/div[@class=&quot;md-container md-ink-ripple&quot;]/div[@class=&quot;md-off&quot;]</value>
+      <webElementGuid>74c8676f-9039-41b6-9330-5963e54a0c94</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//md-radio-button[@id='radio_9']/div/div</value>
+      <webElementGuid>73d506bd-5180-4e60-b954-a2f188d9260a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[9]/md-radio-group/md-radio-button/div/div</value>
+      <webElementGuid>42657446-3852-41bc-84e6-7e7dcbc39225</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
